@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinayaka Classes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: #374151;
+        }
+        .v-logo {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+        }
+        .navbar-item:hover {
+            transform: scale(1.1);
+            transition: transform 0.2s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white shadow-lg p-4 md:p-6">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="v-logo text-5xl font-extrabold text-amber-500">V</span>
+                <span class="text-xl md:text-2xl font-bold text-[#1e3a8a] hidden md:block">VINAYAKA CLASSES</span>
+            </div>
+            <div class="flex space-x-4 md:space-x-8">
+                <a href="#home" class="navbar-item text-gray-700 hover:text-amber-500 transition-colors duration-300 font-semibold">Home</a>
+                <a href="#about" class="navbar-item text-gray-700 hover:text-amber-500 transition-colors duration-300 font-semibold">About</a>
+                <a href="#gallery" class="navbar-item text-gray-700 hover:text-amber-500 transition-colors duration-300 font-semibold">Gallery</a>
+                <a href="#contact" class="navbar-item text-gray-700 hover:text-amber-500 transition-colors duration-300 font-semibold">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Sections -->
+    <div class="pt-20 md:pt-24">
+        <!-- Home Section -->
+        <section id="home" class="container mx-auto px-4 md:px-8 py-16">
+            <div class="relative h-[60vh] md:h-[80vh] flex items-center justify-center text-center bg-cover bg-center rounded-3xl shadow-xl overflow-hidden" style="background-image: url('https://lh3.googleusercontent.com/p/AF1QipP2RDtZTsit6aYBWavy7ulMq-o8Lk6huVLNq3HA=s680-w680-h510-rw')">
+                <div class="absolute inset-0 bg-black opacity-60"></div>
+                <div class="relative z-10 p-6 md:p-12">
+                    <h1 class="text-4xl md:text-7xl font-extrabold text-white leading-tight">VINAYAKA CLASSES</h1>
+                    <p class="mt-4 text-xl md:text-3xl text-amber-300 font-medium">WHERE EDUCATION IS A MISSION</p>
+                    <a href="#contact" class="mt-8 inline-block bg-amber-500 text-[#1e3a8a] font-bold py-3 px-8 rounded-full shadow-lg hover:bg-amber-400 transition-all duration-300 transform hover:scale-105">Join Us Today!</a>
+                </div>
+            </div>
+
+            <div class="mt-16 text-center">
+                <h2 class="text-4xl md:text-5xl font-extrabold text-[#1e3a8a] mb-6">Welcome to Our Family</h2>
+                <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                    We believe that education is more than just grades; it's about building confidence, clarifying concepts, and creating a supportive community. Here at Vinayaka Classes, we don't just teach subjects—we mentor future leaders. Our doors are open to students from Class 6 to 12, ready to help them overcome every challenge with a smile.
+                </p>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="bg-amber-100 py-16">
+            <div class="container mx-auto px-4 md:px-8">
+                <h2 class="text-4xl font-bold text-center text-[#1e3a8a] mb-12">About Our Approach</h2>
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="p-8 bg-white rounded-2xl shadow-lg border border-gray-200">
+                        <p class="text-lg text-gray-700 leading-relaxed">
+                            Our philosophy is simple: **small batches, big results**. We've found that one-on-one attention in a group setting is the key to true understanding. Our experienced teachers are not just instructors; they're guides who walk alongside each student, providing personal attention and tailored support. We understand the "Fear of Boards" and the "Lack of Concept Clarity," and our goal is to turn those fears into confidence.
+                        </p>
+                        <ul class="mt-6 space-y-4 text-gray-600 font-semibold">
+                            <li class="flex items-center space-x-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-amber-500" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                                <span>Personalized Attention in Small Batches</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-amber-500" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                                <span>Expert Teachers, Mentoring Every Step</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-amber-500" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                                <span>Flexible Courses & Regular Tests for Guaranteed Improvement</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-200">
+                        <img src="https://lh3.googleusercontent.com/p/AF1QipMDUFvik8ywUztGcRxi5ivn7AgpRY1-SBhFNSej=s680-w680-h510-rw" alt="Students in a classroom" class="w-full h-auto object-cover md:h-96">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="py-16">
+            <div class="container mx-auto px-4 md:px-8">
+                <h2 class="text-4xl font-bold text-center text-[#1e3a8a] mb-12">Moments from Our Classrooms</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="relative group rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300">
+                        <img src="https://lh3.googleusercontent.com/p/AF1QipOBQTRRHn9rFuyeRV1EPInxBIgAQwnzT2RHUqRh=s680-w680-h510-rw" alt="Teacher Vandana Mam interacting with students" class="w-full h-80 object-cover transform group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="relative group rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300">
+                        <img src="image_4c0db4.jpg" alt="A promotional banner showing Vinayaka Classes features" class="w-full h-80 object-cover transform group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="relative group rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300">
+                        <img src="https://lh3.googleusercontent.com/p/AF1QipP2RDtZTsit6aYBWavy7ulMq-o8Lk6huVLNq3HA=s680-w680-h510-rw" alt="Students studying together in a group" class="w-full h-80 object-cover transform group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="relative group rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300">
+                        <img src="https://lh3.googleusercontent.com/p/AF1QipMPmtpu3IE_jxk9lkPIZmujrImT9FTY5Tesn7ts=s680-w680-h510-rw" alt="Another view of the classroom and students" class="w-full h-80 object-cover transform group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="relative group rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300">
+                        <img src="image_4c0dbc.png" alt="An animated poster highlighting admission details" class="w-full h-80 object-cover transform group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="relative group rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300">
+                        <img src="https://lh3.googleusercontent.com/p/AF1QipMDUFvik8ywUztGcRxi5ivn7AgpRY1-SBhFNSej=s680-w680-h510-rw" alt="A classroom setting at Vinayaka Classes" class="w-full h-80 object-cover transform group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="bg-[#1e3a8a] py-16">
+            <div class="container mx-auto px-4 md:px-8">
+                <h2 class="text-4xl font-bold text-center text-white mb-12">Connect With Us!</h2>
+                <div class="grid md:grid-cols-2 gap-8 items-start">
+                    <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200">
+                        <p class="text-lg font-semibold text-gray-700 mb-4">Ready to start your journey with us? We'd love to hear from you!</p>
+                        <ul class="space-y-4 text-gray-600">
+                            <li class="flex items-center space-x-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-amber-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                </svg>
+                                <span>Flat No. 100, Subarnlata Appartment, SOP Doranda, Ranchi - 834002</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-amber-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.158l-2.052 1.37a11.96 11.96 0 006.703 6.703l1.37-2.052a1 1 0 011.158-.502l4.493 1.498a1 1 0 01.684.948V19a2 2 0 01-2 2h-1C9.717 21 3 14.283 3 6V5z"/>
+                                </svg>
+                                <span>9431570696, 9507104717, 7014120091</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200">
+                        <form class="space-y-4">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700">Full Name</label>
+                                <input type="text" id="name" name="name" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-amber-500 focus:ring focus:ring-amber-500 focus:ring-opacity-50 p-2">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700">Email Address</label>
+                                <input type="email" id="email" name="email" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-amber-500 focus:ring focus:ring-amber-500 focus:ring-opacity-50 p-2">
+                            </div>
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-gray-700">Message</label>
+                                <textarea id="message" name="message" rows="4" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-amber-500 focus:ring focus:ring-amber-500 focus:ring-opacity-50 p-2"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-amber-500 text-[#1e3a8a] py-3 px-4 rounded-md hover:bg-amber-400 transition-colors duration-300 font-semibold shadow-md">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Scroll-to-Top Button -->
+    <button onclick="scrollToTop()" class="fixed bottom-8 right-8 bg-amber-500 text-[#1e3a8a] p-3 rounded-full shadow-lg hover:bg-amber-400 transition-colors duration-300 z-50">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
+        </svg>
+    </button>
+
+    <script>
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
